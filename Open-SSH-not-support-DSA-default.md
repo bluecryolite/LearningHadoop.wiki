@@ -1,5 +1,5 @@
 Open SSH installed in Ubuntu 16.04, is not support DSA default.   
-If you would login SSH without password by using DSA pub-key, you may recevie: root@localhost: Permission Denied.
+If you would login SSH without password by using DSA pub-key, you may receive: root@localhost: Permission Denied.
 
 **Solutions below:**   
 **Solution I:**   
